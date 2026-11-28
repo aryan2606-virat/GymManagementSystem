@@ -1,0 +1,42 @@
+==========================================
+       GYM MANAGEMENT SYSTEM (JAVA)       
+==========================================
+1. Add New Member
+2. View All Members
+3. Search Member by ID
+4. Update Fee Status
+5. Delete Member
+6. Add Trainer
+7. View All Trainers
+8. Save & Exit
+Enter choice: 2
+
+------------------------------------------------------------------------------------------------------
+ID    | Name               | Age  | Phone        | Plan       | Split          | Fees     | Joined
+------------------------------------------------------------------------------------------------------
+102   | ARYAN YADAV        | 21   | 830240420    | Annual     | PPL (Push-Pull-Legs) | PAID     | 2026-11-17
+103   | Ishan              | 21   | 9119045837   | Quarterly  | PPL (Push-Pull-Legs) | PAID     | 2026-11-17
+104   | Tanish             | 21   | 6005379984   | Annual     | PPL (Push-Pull-Legs) | PAID     | 2026-11-17
+105   | Priyansh Rohilla   | 21   | 7619706606   | Annual     | ppl            | PAID     | 2026-11-17
+106   | Aryan              | 21   | 8302404280   | Monthly    | PPL (Push-Pull-Legs) | PAID     | 2026-11-25
+------------------------------------------------------------------------------------------------------
+
+==========================================
+       GYM MANAGEMENT SYSTEM (JAVA)       
+==========================================
+1. Add New Member
+2. View All Members
+3. Search Member by ID
+4. Update Fee Status
+5. Delete Member
+6. Add Trainer
+7. View All Trainers
+8. Save & Exit
+Enter choice: 7
+
+-----------------------------------------------------------------
+ID    | Name               | Specialization       | Shift     
+-----------------------------------------------------------------
+1     | Vijender           | Strength             | Morning   
+2     | KAPIL              | Strength & Conditioning | Evening   
+-----------------------------------------------------------------
